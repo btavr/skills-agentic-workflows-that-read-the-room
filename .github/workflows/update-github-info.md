@@ -26,6 +26,7 @@ network:
   allowed:
     - github.blog
     - github.com
+    - awesome-copilot.github.com
 engine:
   id: copilot
   copilot-sdk: true
@@ -38,6 +39,7 @@ making any changes. Fetch and review:
 
 - GitHub Blog: https://github.blog/latest/
 - GitHub Changelog: https://github.blog/changelog/
+- Awesome Copilot workflows: https://awesome-copilot.github.com/workflows/
 
 Select only recent, verified updates that are useful to Mona's developer
 audience. Keep summaries concise and practical, preserve the existing content
